@@ -1,3 +1,4 @@
+# Detect circles in a local video; change the video path below before running.
 import cv2 as cv
 import numpy as np
 

@@ -1,3 +1,5 @@
+# Request a structured Gemini response and validate its JSON against a schema.
+# Configure Gemini credentials in the environment before running.
 from google import genai
 from pydantic import BaseModel as bm
 from typing import Literal
@@ -21,6 +23,7 @@ logging.info("user inout recieved")
 # using prompt template
 prompt=f""" you are a assistant and your job is to help user by providing him  proper step by step method  as a  numbered list for his request and end with a type of service 
 question:{input_user}""" #f""" """" helps create a f string which is a strinfg that can be added easily
+# Retry responses that cannot be parsed or validated against the schema.
 for attempt in range(3):
     logging.info("Attempt %d started", attempt)
     try:

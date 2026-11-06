@@ -1,3 +1,5 @@
+# Small retrieval-augmented generation experiment using a fixed document corpus.
+# Configure Gemini credentials and install the imported NLP libraries first.
 from google import genai
 from pydantic import BaseModel
 from typing import Literal, List
@@ -46,6 +48,7 @@ w2v_model = Word2Vec(
 # this is training model of wordtovec where every token is given 100 d vector and widow size is for window contect ot be for 5 words only,mincount tells no to take those word which are less than 1 in freq
 # workers tell no of core working on the task 
 def embed_document(text):
+    # Average known word vectors; unseen words do not contribute to the embedding.
     tokens = word_tokenize(text.lower())
     vectors = []
 #the words are tokenised into vectors 

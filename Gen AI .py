@@ -1,3 +1,4 @@
+# Minimal interactive chat example; supply a valid key locally before running.
 from openai import OpenAI
 client = OpenAI(api_key="API KEY")
 user_input = input("You: ")
