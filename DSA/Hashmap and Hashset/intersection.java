@@ -1,3 +1,5 @@
+// Problem: Find common elements of two collections.
+
 import java.util.*;
 public class intersection {
     public static void main(String args[]){

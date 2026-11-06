@@ -1,3 +1,5 @@
+// Problem: Calculate a power recursively.
+
 import java.util.*;
 
 public class powerofn {

@@ -1,3 +1,5 @@
+// Problem: Calculate the product of a number's digits recursively.
+
 
 import java.util.Scanner;
 public class productofdigits {

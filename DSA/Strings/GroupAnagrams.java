@@ -1,3 +1,5 @@
+// Problem: Group strings that are anagrams of one another.
+
 import java.util.*;
 
 public class GroupAnagrams {

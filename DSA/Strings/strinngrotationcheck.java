@@ -1,3 +1,5 @@
+// Problem: Check whether one string is a rotation of another.
+
 import java.util.Scanner;
 
 public class strinngrotationcheck {

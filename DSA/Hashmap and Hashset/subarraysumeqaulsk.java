@@ -1,3 +1,5 @@
+// Problem: Count subarrays whose sum equals k.
+
 import java.util.*;
 
 public class subarraysumeqaulsk {

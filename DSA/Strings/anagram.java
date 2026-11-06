@@ -1,3 +1,5 @@
+// Problem: Check whether two strings are anagrams.
+
 import java.util.Scanner;
 import java.util.Arrays;
 

@@ -1,3 +1,5 @@
+// Problem: Count consonants in a string.
+
 import java.util.Scanner;
 
 public class consonantcount {

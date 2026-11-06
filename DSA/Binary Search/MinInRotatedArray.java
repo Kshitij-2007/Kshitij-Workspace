@@ -1,3 +1,5 @@
+// Problem: Find the minimum element in a rotated sorted array.
+
 import java.util.*;
 
 public class MinInRotatedArray {

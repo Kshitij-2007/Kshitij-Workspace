@@ -1,3 +1,5 @@
+// Problem: Find leaders in an array.
+
 import java.util.*;
 
 public class leader{

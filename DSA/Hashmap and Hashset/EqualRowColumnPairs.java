@@ -1,3 +1,5 @@
+// Problem: Count equal row and column pairs in a matrix.
+
 import java.util.*;
 
 public class EqualRowColumnPairs {

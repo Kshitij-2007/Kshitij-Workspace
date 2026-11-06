@@ -1,3 +1,5 @@
+// Problem: Find the peak in a mountain array.
+
 import java.util.Scanner;
 
 public class MountainPeak {

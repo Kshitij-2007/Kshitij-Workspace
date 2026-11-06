@@ -1,3 +1,5 @@
+// Problem: Remove duplicate elements from a collection.
+
 import java.util.*;
 public class removeduplicate {
     public static void main(String args[]){

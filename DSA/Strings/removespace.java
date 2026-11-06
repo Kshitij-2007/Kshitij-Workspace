@@ -1,3 +1,5 @@
+// Problem: Remove spaces from a string.
+
 import java.util.Scanner;
 
 public class removespace {

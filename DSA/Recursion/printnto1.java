@@ -1,3 +1,5 @@
+// Problem: Print numbers from n down to 1 recursively.
+
     import java.util.Scanner;
 
 public class printnto1 {

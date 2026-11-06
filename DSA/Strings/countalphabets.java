@@ -1,3 +1,5 @@
+// Problem: Count alphabetic characters in a string.
+
 import java.util.Scanner;
 
 public class countalphabets {

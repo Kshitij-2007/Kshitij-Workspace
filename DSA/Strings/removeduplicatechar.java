@@ -1,3 +1,5 @@
+// Problem: Remove duplicate characters from a string.
+
 import java.util.*;
 
 public class removeduplicatechar {

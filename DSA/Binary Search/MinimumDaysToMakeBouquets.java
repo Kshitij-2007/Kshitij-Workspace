@@ -1,3 +1,5 @@
+// Problem: Find the minimum day needed to make the required bouquets.
+
 import java.util.*;
 
 public class MinimumDaysToMakeBouquets {

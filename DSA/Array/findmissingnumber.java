@@ -1,3 +1,5 @@
+// Problem: Find the missing number in a sequence.
+
 import java.util.Scanner;
 
 public class findmissingnumber {

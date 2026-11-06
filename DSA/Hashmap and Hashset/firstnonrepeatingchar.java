@@ -1,3 +1,5 @@
+// Problem: Find the first non-repeating character.
+
 import java.util.*;
 
 public class firstnonrepeatingchar {

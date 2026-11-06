@@ -1,3 +1,5 @@
+// Problem: Count vowels in a string.
+
 import java.util.Scanner;
 
 public class vowelcount {

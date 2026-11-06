@@ -1,3 +1,5 @@
+// Problem: Find the length of the longest common subsequence of two strings.
+
 public class LCS {
 
     public static int longestCommonSubsequence(String s1, String s2) {

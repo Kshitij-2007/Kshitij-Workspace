@@ -1,3 +1,5 @@
+// Problem: Find a duplicate number in an array.
+
 import java.util.*;
 public class duplicatenum {
     public static void main(String args[]){

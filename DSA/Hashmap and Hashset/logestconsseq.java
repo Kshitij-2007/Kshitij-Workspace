@@ -1,3 +1,5 @@
+// Problem: Find the length of a longest consecutive sequence.
+
 import java.util.*;
 
 public class logestconsseq {

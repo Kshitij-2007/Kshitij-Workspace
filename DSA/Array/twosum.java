@@ -1,3 +1,5 @@
+// Problem: Find two array elements that add up to a target.
+
 import java.util.*;
 
 public class twosum {

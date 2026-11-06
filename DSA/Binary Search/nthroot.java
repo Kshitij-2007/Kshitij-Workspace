@@ -1,3 +1,5 @@
+// Problem: Find the integer nth root of a number.
+
 import java.util.*;
 public class nthroot {
     public static void main(String[] args) {

@@ -1,3 +1,5 @@
+// Problem: Maximize the minimum distance when placing cows in stalls.
+
 import java.util.*;
 
 public class aggressivecows {

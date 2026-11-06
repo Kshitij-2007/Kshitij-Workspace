@@ -1,3 +1,5 @@
+// Problem: Find the peak element in a mountain array.
+
 while(l < r) {
 
     int mid = l + (r - l) / 2;

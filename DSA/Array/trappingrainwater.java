@@ -1,3 +1,5 @@
+// Problem: Calculate the water trapped between bars.
+
 import java.util.Scanner;
 
 public class trappingrainwater {

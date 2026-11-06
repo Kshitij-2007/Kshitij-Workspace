@@ -1,3 +1,5 @@
+// Problem: Find the smallest element of an array.
+
 import java.util.Scanner;
 
 public class Smallestelement {

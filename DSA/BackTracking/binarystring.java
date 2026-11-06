@@ -1,3 +1,5 @@
+// Problem: Generate binary strings using backtracking.
+
 import java.util.*;
 public class binarystring {
     void generate(String current,int n){

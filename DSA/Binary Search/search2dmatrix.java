@@ -1,3 +1,5 @@
+// Problem: Search for a target in a sorted two-dimensional matrix.
+
 import java.util.Scanner;
 
 public class search2dmatrix {

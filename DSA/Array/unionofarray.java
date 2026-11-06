@@ -1,3 +1,5 @@
+// Problem: Find the union of two arrays.
+
 
 import java.util.*;
 public class unionofarray {    

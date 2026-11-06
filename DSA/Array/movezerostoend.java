@@ -1,3 +1,5 @@
+// Problem: Move zero values to the end of an array.
+
 import java.util.Scanner;
 
 public class movezerostoend {

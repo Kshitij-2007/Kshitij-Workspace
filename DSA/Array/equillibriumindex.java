@@ -1,3 +1,5 @@
+// Problem: Find an index with equal sums on both sides.
+
 import java.util.Scanner;
 
 public class equillibriumindex {

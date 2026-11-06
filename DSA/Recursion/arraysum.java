@@ -1,3 +1,5 @@
+// Problem: Find the sum of array elements recursively.
+
 import java.util.*;
 
 public class arraysum {

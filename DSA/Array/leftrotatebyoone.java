@@ -1,3 +1,5 @@
+// Problem: Rotate an array left by one position.
+
 import java.util.Scanner;
 
 public class leftrotatebyoone {

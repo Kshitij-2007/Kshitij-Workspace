@@ -1,3 +1,5 @@
+// Problem: Reverse the digits of a number recursively.
+
 import java.util.Scanner;
 
 public class reversenumber {

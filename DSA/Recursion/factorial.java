@@ -1,3 +1,5 @@
+// Problem: Calculate a factorial recursively.
+
 import java.util.*;
 
 public class factorial {

@@ -1,3 +1,5 @@
+// Problem: Rearrange positive and negative array elements.
+
 import java.util.*;
 
 public class Rearangeposneg {

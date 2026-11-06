@@ -1,3 +1,5 @@
+// Problem: Check an array for duplicate elements.
+
 import java.util.*;
 public class duplicate {
     public static void main(String args[]){

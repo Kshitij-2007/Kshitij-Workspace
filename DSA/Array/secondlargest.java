@@ -1,3 +1,5 @@
+// Problem: Find the second-largest array element.
+
 import java.util.Scanner;
 
 public class secondlargest {

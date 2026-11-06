@@ -1,3 +1,5 @@
+// Problem: Count special characters in a string.
+
 import java.util.Scanner;
 
 public class countspecailchar {

@@ -1,3 +1,5 @@
+// Problem: Find the maximum amount obtainable without robbing adjacent houses.
+
 import java.util.*;
 public class houserobber {
 

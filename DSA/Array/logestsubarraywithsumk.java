@@ -1,3 +1,5 @@
+// Problem: Find a longest subarray whose sum is k.
+
 import java.util.HashMap;
 import java.util.Scanner;
 

@@ -1,3 +1,5 @@
+// Problem: Find the repeating and missing numbers in an array.
+
 import java.util.*;
 
 public class findingrepeating_missingnum {

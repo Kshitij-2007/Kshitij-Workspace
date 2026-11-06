@@ -1,3 +1,5 @@
+// Problem: Convert lowercase characters to uppercase.
+
 import java.util.Scanner;
 
 public class lowertouppercase {

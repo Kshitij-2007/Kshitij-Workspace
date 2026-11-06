@@ -1,3 +1,5 @@
+// Problem: Find a majority element in an array.
+
 
 import java.util.*;
 public class majorityelement {

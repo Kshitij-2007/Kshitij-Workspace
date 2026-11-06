@@ -1,3 +1,5 @@
+// Problem: Find the longest run of consecutive ones.
+
 
     import java.util.*;
 public class maxconseccutive1 {

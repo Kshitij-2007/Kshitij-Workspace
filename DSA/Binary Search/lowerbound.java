@@ -1,3 +1,5 @@
+// Problem: Find the lower-bound position of a target in a sorted array.
+
 import java.util.Scanner;
 
 public class lowerbound {

@@ -1,3 +1,5 @@
+// Problem: Sort an array of color categories.
+
 import java.util.Scanner;
 
 public class sortcolors {

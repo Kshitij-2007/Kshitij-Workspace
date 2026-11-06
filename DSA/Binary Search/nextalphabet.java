@@ -1,3 +1,5 @@
+// Problem: Find the next alphabet character after a target in sorted input.
+
 import java.util.Scanner;
 
 public class nextalphabet {

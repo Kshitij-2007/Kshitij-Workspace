@@ -1,3 +1,5 @@
+// Problem: Find the largest element of an array.
+
 import java.util.Scanner;
 public class largestelement {
     

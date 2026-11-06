@@ -1,3 +1,5 @@
+// Problem: Check whether two strings are isomorphic.
+
 import java.util.*;
 
 public class IsomorphicStrings {

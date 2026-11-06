@@ -1,3 +1,5 @@
+// Problem: Find a longest palindromic substring.
+
 import java.util.*;
 
 public class longestpalindromicsubstring {

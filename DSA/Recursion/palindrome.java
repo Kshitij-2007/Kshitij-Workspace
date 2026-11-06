@@ -1,3 +1,5 @@
+// Problem: Check whether the input is a palindrome.
+
 
     import java.util.Scanner;
 

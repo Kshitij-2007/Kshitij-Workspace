@@ -1,3 +1,5 @@
+// Problem: Find a peak element in an array.
+
 import java.util.*;
 
 public class peakelement {

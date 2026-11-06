@@ -1,3 +1,5 @@
+// Problem: Rotate an array left by k positions.
+
 import java.util.Scanner;
 
 public class leftrotatebyk {

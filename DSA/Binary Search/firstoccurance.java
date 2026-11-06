@@ -1,3 +1,5 @@
+// Problem: Find the first occurrence of a target.
+
 import java.util.*;
 
 public class firstoccurance {

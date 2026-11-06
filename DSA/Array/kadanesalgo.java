@@ -1,3 +1,5 @@
+// Problem: Find a maximum-sum contiguous subarray using Kadane's algorithm.
+
 
 import java.util.*;
 public class kadanesalgo {

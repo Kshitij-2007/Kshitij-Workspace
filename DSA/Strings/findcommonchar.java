@@ -1,3 +1,5 @@
+// Problem: Find common characters in strings.
+
 import java.util.*;
 
 public class findcommonchar {

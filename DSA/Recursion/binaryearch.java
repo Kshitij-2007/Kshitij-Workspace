@@ -1,3 +1,5 @@
+// Problem: Search a sorted array recursively using binary search.
+
 public class binaryearch {
 
     int run(int[] a, int low, int high, int t) {

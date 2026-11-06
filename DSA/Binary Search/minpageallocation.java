@@ -1,3 +1,5 @@
+// Problem: Minimize the maximum pages assigned when allocating books.
+
 class Solution {
 
     public int findPages(int[] arr, int n, int m) {

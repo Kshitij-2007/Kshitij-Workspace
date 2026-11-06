@@ -1,3 +1,5 @@
+// Problem: Search for a target in a rotated sorted array.
+
 import java.util.Scanner;
 
 public class RotatedSearch {

@@ -1,3 +1,5 @@
+// Problem: Rotate a matrix by 90 degrees.
+
 import java.util.Scanner;
 
 public class rotatematrix90degree {

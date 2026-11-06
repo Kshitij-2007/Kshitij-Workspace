@@ -1,3 +1,5 @@
+// Problem: Check whether a string contains only digits.
+
 import java.util.*;
 public class containsonlydigits {
     public static void main(String args[]) {

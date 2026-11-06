@@ -1,3 +1,5 @@
+// Problem: Find a target-sum pair in a sorted array using two pointers.
+
 import java.util.*;
 
 public class twosumsorted {

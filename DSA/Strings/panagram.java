@@ -1,3 +1,5 @@
+// Problem: Check whether a sentence is a pangram.
+
 import java.util.Scanner;
 
 public class panagram {

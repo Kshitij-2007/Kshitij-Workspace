@@ -1,3 +1,5 @@
+// Problem: Check whether parentheses are balanced.
+
 import java.util.*;
 
 public class balancedparanthesis {

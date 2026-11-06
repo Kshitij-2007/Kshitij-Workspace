@@ -1,3 +1,5 @@
+// Problem: Solve a coin-change problem.
+
 import java.util.Arrays;
 
 public class coinchange {

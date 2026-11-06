@@ -1,3 +1,5 @@
+// Problem: Compress a string by grouping repeated characters.
+
 import java.util.Scanner;
 
 public class stringcompression {

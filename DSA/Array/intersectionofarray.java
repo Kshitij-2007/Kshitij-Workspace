@@ -1,3 +1,5 @@
+// Problem: Find common elements of two arrays.
+
 import java.util.*;
 public class intersectionofarray {
       

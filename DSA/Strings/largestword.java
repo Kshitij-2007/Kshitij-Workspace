@@ -1,3 +1,5 @@
+// Problem: Find the largest word in a sentence.
+
 import java.util.*;
 
 public class largestword {

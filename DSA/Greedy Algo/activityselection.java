@@ -1,3 +1,5 @@
+// Problem: Select compatible activities using a greedy strategy.
+
 import java.util.Arrays;
 
 class Activity {

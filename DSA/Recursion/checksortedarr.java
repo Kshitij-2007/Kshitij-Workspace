@@ -1,3 +1,5 @@
+// Problem: Check recursively whether an array is sorted.
+
 import java.util.Scanner;
 
 public class checksortedarr {

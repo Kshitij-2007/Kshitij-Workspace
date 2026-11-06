@@ -1,3 +1,5 @@
+// Problem: Find the maximum sum of a subarray of length k.
+
 public class MaxSumSubarrayK {
 
     public static int maxSum(int[] arr, int k) {

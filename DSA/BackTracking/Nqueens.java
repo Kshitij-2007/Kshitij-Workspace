@@ -1,3 +1,5 @@
+// Problem: Place queens on a chessboard so they do not attack one another.
+
 import java.util.*;
 
 public class Nqueens {

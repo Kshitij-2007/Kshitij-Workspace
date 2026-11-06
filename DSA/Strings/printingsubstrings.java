@@ -1,3 +1,5 @@
+// Problem: Print substrings of a string.
+
 import java.util.Scanner;
 
 public class printingsubstrings {

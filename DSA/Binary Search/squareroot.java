@@ -1,3 +1,5 @@
+// Problem: Find the integer square root using binary search.
+
 import java.util.Scanner;
 
 public class squareroot {

@@ -1,3 +1,5 @@
+// Problem: Find the longest substring without repeating characters.
+
 import java.util.*;
 public class logestsubstringwithoutrepeatingchar {
     public static void main(String args[]){

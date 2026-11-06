@@ -1,3 +1,5 @@
+// Problem: Count ways to climb stairs using dynamic programming.
+
 import java.util.*;
 
 public class climbingstair {

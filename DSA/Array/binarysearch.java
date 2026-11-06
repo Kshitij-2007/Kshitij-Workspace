@@ -1,3 +1,5 @@
+// Problem: Search a sorted array for a target using binary search.
+
 
 import java.util.*;
 public class binarysearch {

@@ -1,3 +1,5 @@
+// Problem: Find the maximum array element recursively.
+
 import java.util.*;
 
 public class maxelement {

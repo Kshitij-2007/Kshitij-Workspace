@@ -1,3 +1,5 @@
+// Problem: Search an array for a target using linear search.
+
 import java.util.*;
 
 public class linearsearch {

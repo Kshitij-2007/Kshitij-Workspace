@@ -1,3 +1,5 @@
+// Problem: Find the last occurrence of a target.
+
 import java.util.Scanner;
 
 public class lastoccurance {

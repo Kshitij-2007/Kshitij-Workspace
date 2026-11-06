@@ -1,3 +1,5 @@
+// Problem: Find a missing number using binary search.
+
 import java.util.*;
 public class missingnum {
     public static int missingnum(int []arr){

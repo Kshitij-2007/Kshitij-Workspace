@@ -1,3 +1,5 @@
+// Problem: Count the frequency of array elements.
+
 import java.util.*;
 
 public class countfreq {

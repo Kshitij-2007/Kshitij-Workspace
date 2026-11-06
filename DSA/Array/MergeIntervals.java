@@ -1,3 +1,5 @@
+// Problem: Merge overlapping intervals.
+
 import java.util.*;
 
 public class MergeIntervals {

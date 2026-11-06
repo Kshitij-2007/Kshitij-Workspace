@@ -1,3 +1,5 @@
+// Problem: Maximize knapsack value when fractional items are allowed.
+
 import java.util.Arrays;
 
 class Item {

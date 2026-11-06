@@ -1,3 +1,5 @@
+// Problem: Count digits in a string.
+
 import java.util.Scanner;
 
 public class countdigits {

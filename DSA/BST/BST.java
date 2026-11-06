@@ -1,3 +1,5 @@
+// Problem: Implement and demonstrate a binary search tree.
+
 class Node{
     int Data;
     Node right;

@@ -1,3 +1,5 @@
+// Problem: Find duplicate characters in a string.
+
 import java.util.*;
 
 public class duplicatechar {

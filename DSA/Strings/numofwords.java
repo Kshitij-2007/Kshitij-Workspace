@@ -1,3 +1,5 @@
+// Problem: Count words in a sentence.
+
 import java.util.Scanner;
 
 public class numofwords {

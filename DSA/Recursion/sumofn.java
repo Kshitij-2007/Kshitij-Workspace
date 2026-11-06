@@ -1,3 +1,5 @@
+// Problem: Calculate the sum of the first n natural numbers recursively.
+
 import java.util.*;
 public class sumofn {
     int run(int n) {

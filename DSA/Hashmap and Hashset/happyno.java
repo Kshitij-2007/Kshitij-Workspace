@@ -1,3 +1,5 @@
+// Problem: Determine whether a number is a happy number.
+
 import java.util.*;
 
 public class happyno {

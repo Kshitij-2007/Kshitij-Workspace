@@ -1,3 +1,5 @@
+// Problem: Sort values using selection sort.
+
 import java.util.*;
 public class selectionsort {
     // in this sorting we find the min in the array and replace it at the front of the array
